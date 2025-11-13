@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VICKY-PORTFOLIO</title>
+    <!-- ✅ Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- ✅ Confetti JS -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="/styles.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: radial-gradient(circle at center, #0b0c10 0%, #000000 100%);
+            color: white;
+            font-family: "Poppins", sans-serif;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            animation: fadeInDown 1.5s ease-out;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: #aaa;
+            animation: fadeInUp 2s ease-out;
+        }
+
+        .btn-custom {
+            background: linear-gradient(45deg, #007bff, #00b4d8);
+            border: none;
+            color: white;
+            padding: 10px 25px;
+            font-size: 1.1rem;
+            border-radius: 30px;
+            margin-top: 20px;
+            animation: fadeInUp 2.5s ease-out;
+            transition: transform 0.3s ease;
+        }
+
+        .btn-custom:hover {
+            transform: scale(1.1);
+            background: linear-gradient(45deg, #00b4d8, #007bff);
+            color: white;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 400px;
+        }
+
+        .skills-1 {
+            background: #1a1a2e;
+            padding: 50px 0;
+        }
+
+        .text-skills {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: #16213e;
+            color: white;
+            border: 1px solid #0f3460;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 180, 216, 0.3);
+        }
+        .hero-section {
+            background-image: url(/image/pexels-abdghat-1631677.jpg);
+            background-size: cover;
+            background-position: center;    
+        }
+    </style>
+</head>
+<body>
+    <!-- REPLACED: compact topbar instead of the large duplicate welcome -->
+<div class="d-flex justify-content-between align-items-center px-3 py-3 bg-black text-light">
+    <div class="small">
+        Quick intro — I'm <strong>Vigneshwaran</strong>, Commerce grad · Accounting & Finance
+    </div>
+    <div class="small">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vigneshwaran.17p@gmail.com&su=Hello&body=Hi%20Vigneshwaran"
+               target="_blank" rel="noopener" class="text-light me-3">Email</a>
+        <a href="https://wa.me/9345451653" target="_blank" rel="noopener" class="text-light">WhatsApp</a>
+    </div>
+</div>
+
+<!-- NEW: Distinct hero (two-column) -->
+<section id="home" class="hero-section py-5 text-white">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-md-6">
+                <h1 class="display-4 fw-bold mb-3">Hi — I'm Vigneshwaran</h1>
+                <p class="lead mb-3 text-white">Commerce graduate focused on accounting, financial reporting and basic data automation. I help organisations with accurate bookkeeping, clear reports and simple automation to save time.</p>
+
+                <ul class="mb-4 text-white">
+                    <li>Accounting & Financial Statement Preparation</li>
+                    <li>Advanced Excel (pivot, formulas, basic macros)</li>
+                    <li>Basic Python for automation & data tasks</li>
+                </ul>
+
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="/image/P_Vigneshwaran_Resume .pdf" class="btn btn-primary btn-lg" target="_blank">View Resume</a>
+                    <a href="#contact" class="btn btn-outline-light btn-lg">Contact</a>
+                    <a href="https://wa.me/9345451653" target="_blank" rel="noopener" class="btn btn-success btn-lg">Message</a>
+                </div>
+            </div>      
+            <div class="col-md-6 text-center">
+                <div class="shadow rounded-circle d-inline-block overflow-hidden" style="width:220px;height:220px;">
+                    <img src="./image/Picsart_25-11-13_11-58-41-532.png" alt="Profile" class="img-fluid h-100 w-100" style="object-fit:cover;">
+                </div>
+                <p class="mt-3 text-dark">Open to internships & entry-level roles</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- About Section -->
+    <section id="about" class="about-sec py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">About Me</h2>
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <img src="/image/Picsart_25-11-13_11-58-41-532.png" alt="Profile" class="profile-1 img-fluid rounded-circle mb-4">
+                </div>
+                <div class="col-md-6 fs-5">
+                    <p>Motivated and detail-oriented commerce graduate seeking opportunities to contribute to the organisational growth by leveraging my academic skills, practical knowledge and eagerness to learn in a dynamic and professional environment.</p>
+                    <p>I am passionate about exploring opportunities in accounting, finance, and data analysis. I'm eager to apply my skills and continue growing in a professional environment.</p>
+                    <p>Feel free to explore my portfolio and get in touch!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-1">
+        <div class="container py-5">
+            <h2 class="text-skills text-center">My Skills</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title">Ms-Word</h4>
+                            <img class="msw-1" src="/image/word.png" alt="Ms-Word" class="img-fluid mb-4">
+                            <p class="card-text">Proficient in creating and editing documents, reports, and presentations using Microsoft Word.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title">Ms-Excel</h4>
+                            <img class="msw-1" src="/image/excel.jpg" alt="Ms-Excel" class="img-fluid mb-4">
+                            <p class="card-text">Expert in data analysis, spreadsheets, and financial calculations using Microsoft Excel.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Accounting</h5>
+                            <img class="msw-1" src="/image/accounts.jpg" alt="Accounting" class="img-fluid mb-4">
+                            <p class="card-text">Strong knowledge of accounting principles and financial statement preparation.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title">Tally Prime</h4>
+                            <img class="msw-1" src="/image/tally.png" alt="Tally Prime" class="img-fluid mb-4">
+                            <p class="card-text">Experienced in using Tally Prime for accounting and financial management.</p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title">Python</h4>
+                            <img class="msw-1" src="/image/python.jpg" alt="Python" class="img-fluid mb-4">
+                            <p class="card-text">Experienced in programming and automation using Python.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Confetti Animation -->
+    <script>
+        window.onload = () => {
+            const duration = 5 * 1000;
+            const end = Date.now() + duration;
+
+            (function frame() {
+                confetti({
+                    particleCount: 7,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0 }
+                });
+                confetti({
+                    particleCount: 7,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1 }
+                });
+
+                if (Date.now() < end) {
+                    requestAnimationFrame(frame);
+                }
+            })();
+        };
+    </script>
+<section id="contact" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Contact Me</h2>
+        <p class="text-center fs-5">Feel free to reach out for collaborations or just a friendly hello!</p>
+        <div class="text-center">
+         <!-- opens Gmail compose in a new tab -->
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vigneshwaran.17p@gmail.com&su=Hello&body=Hi%20Vigneshwaran"
+               target="_blank" rel="noopener" class="btn btn-outline-light btn-lg">
+               Mailing Address
+            </a>
+        </div>
+    </div>
+</section>
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2024 Vigneshwaran. All rights reserved.</p>
+    </footer>
+</body>
+</html>
